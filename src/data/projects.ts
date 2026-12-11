@@ -14,7 +14,7 @@ export const projects: Project[] = [
     },
     category: 'android',
     status: 'stable',
-    version: 'v0.21.1',
+    version: 'v0.21.21',
     platform: 'Android 8.0+',
     license: 'Apache 2.0',
     openSource: true,
@@ -152,7 +152,128 @@ export const projects: Project[] = [
       ]
     },
     links: {
-      internalRoute: '/projects/universal-remote'
+      internalRoute: '/projects/universal-remote',
+      github: 'https://github.com/Marco-arch/UniversalRemote'
+    }
+  },
+  {
+    id: 'mtga-tutor',
+    name: 'MtgaTutor',
+    tagline: {
+      pt: 'Hub de decks, coleção e craftabilidade para Magic: The Gathering Arena.',
+      en: 'Deck hub, collection tracker, and craftability companion for MTG Arena.'
+    },
+    description: {
+      pt: 'Aplicativo Web e Android (Capacitor) que sincroniza sua coleção real a partir do Player.log do MTGA, calcula craftabilidade em decks do Moxfield e EDHREC, oferece construtor e playtest de decks e inclui enciclopédia interativa da Lore.',
+      en: 'Web and Android (Capacitor) app that syncs your real collection from MTGA Player.log, checks craftability against Moxfield and EDHREC decks, provides deck building and playtesting, and includes an interactive Lore encyclopedia.'
+    },
+    category: 'web',
+    status: 'stable',
+    version: 'v9.21',
+    platform: 'Web & Android (Capacitor 8)',
+    license: 'Open Source',
+    openSource: true,
+    isFeatured: true,
+    icon: '/mtgatutor/icon.svg',
+    technologies: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind CSS 4', 'Capacitor 8', 'Scryfall / Moxfield / EDHREC'],
+    features: {
+      pt: [
+        'Sincronização da coleção, Wildcards, Ouro, Gemas e histórico via Player.log do MTGA',
+        'Busca de decks no Moxfield e comandantes no EDHREC com cálculo de craftabilidade',
+        'Análise de curva de mana, base de terras, combos (Commander Spellbook) e playtest',
+        'Enciclopédia narrativa de Magic (Lore) com linha do tempo, personagens e atlas de planos'
+      ],
+      en: [
+        'Collection, Wildcards, Gold, Gems, and match history sync from MTGA Player.log',
+        'Moxfield deck search and EDHREC commander hub with live craftability calculation',
+        'Mana curve analysis, land base tuning, combos (Commander Spellbook), and playtesting',
+        'Interactive Magic Lore encyclopedia with timeline, character gallery, and planar atlas'
+      ]
+    },
+    highlights: {
+      pt: [
+        {
+          title: 'Craftabilidade Real',
+          desc: 'Mostra exatamente quais cartas faltam e quantos coringas você precisa para montar qualquer deck.'
+        },
+        {
+          title: 'Web + Android Nativo',
+          desc: 'Mesma experiência fluida no navegador e empacotada em APK via Capacitor 8 com cache offline.'
+        }
+      ],
+      en: [
+        {
+          title: 'Real Craftability',
+          desc: 'Shows exactly which cards are missing and how many wildcards you need for any deck.'
+        },
+        {
+          title: 'Web + Native Android',
+          desc: 'Same smooth experience in the browser and packaged as an Android APK via Capacitor 8 with offline cache.'
+        }
+      ]
+    },
+    links: {
+      github: 'https://github.com/Marco-arch/MtgaTutor'
+    }
+  },
+  {
+    id: 'wheres-my-money',
+    name: 'WheresMyMoney',
+    tagline: {
+      pt: 'Controle financeiro pessoal no Android com captura automática de notificações PIX.',
+      en: 'Personal Android finance tracker with automatic PIX and bank notification capture.'
+    },
+    description: {
+      pt: 'Aplicativo Android nativo em Kotlin e Jetpack Compose (em fase de desenvolvimento e testes) que unifica Nubank e PicPay em um saldo único, captura lançamentos pelas notificações em tempo real e integra Open Finance (Pluggy) e extratos OFX/CSV.',
+      en: 'Native Android app in Kotlin and Jetpack Compose (in development and testing) unifying Nubank and PicPay into a single balance, capturing transactions via real-time notifications, with Open Finance (Pluggy) and OFX/CSV import.'
+    },
+    category: 'android',
+    status: 'development',
+    version: 'v0.4.2',
+    platform: 'Android 8.0+ (Target 36)',
+    license: 'Open Source',
+    openSource: true,
+    isFeatured: false,
+    icon: '/wheresmymoney/icon.svg',
+    technologies: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Room Database', 'WorkManager', 'Open Finance (Pluggy)'],
+    features: {
+      pt: [
+        'Captura automática de gastos e PIX a partir de notificações do Nubank e PicPay',
+        'Saldo unificado na tela principal com controle de Guardado e Faturas',
+        'Sincronização complementar via Open Finance (Meu Pluggy) sem duplicar lançamentos',
+        'Importação manual de extratos OFX/CSV, orçamentos e lembretes em segundo plano'
+      ],
+      en: [
+        'Automatic expense and PIX capture from Nubank and PicPay notifications',
+        'Unified balance view with savings and credit card bill tracking',
+        'Complementary Open Finance (Pluggy) sync without duplicating entries',
+        'Manual OFX/CSV statement import, budgets, and background bill reminders'
+      ]
+    },
+    highlights: {
+      pt: [
+        {
+          title: 'Notificação em Tempo Real',
+          desc: 'Registra gastos instantaneamente assim que a notificação bancária chega no aparelho.'
+        },
+        {
+          title: '100% Local e Privado',
+          desc: 'Dados persistidos localmente com Room Database e armazenamento seguro no próprio dispositivo.'
+        }
+      ],
+      en: [
+        {
+          title: 'Real-Time Notification Capture',
+          desc: 'Logs expenses immediately as bank notifications arrive on the device.'
+        },
+        {
+          title: '100% Local & Private',
+          desc: 'Data persisted locally with Room Database and on-device secure storage.'
+        }
+      ]
+    },
+    links: {
+      github: 'https://github.com/Marco-arch/WheresMyMoney'
     }
   }
 ];
