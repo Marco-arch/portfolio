@@ -1,0 +1,165 @@
+import { Project } from '../types/project';
+
+export const projects: Project[] = [
+  {
+    id: 'yomudoom',
+    name: 'YomuDoom',
+    tagline: {
+      pt: 'Leitor de mangás e quadrinhos para Android com busca consolidada inteligente.',
+      en: 'Manga and comic reader for Android with smart consolidated search.'
+    },
+    description: {
+      pt: 'Fork do Mihon aprimorado com identidade própria, busca consolidada que prioriza fontes por contagem de capítulos, recomendações baseadas no histórico e biblioteca, e autoscroll no modo Webtoon.',
+      en: 'Enhanced Mihon fork with its own identity, consolidated search prioritizing sources with the most chapters, local library-based recommendations, and auto-scroll in Webtoon mode.'
+    },
+    category: 'android',
+    status: 'stable',
+    version: 'v0.21.1',
+    platform: 'Android 8.0+',
+    license: 'Apache 2.0',
+    openSource: true,
+    isFeatured: true,
+    icon: '/yomudoom/icon.png',
+    banner: '/yomudoom/search-consolidated.png',
+    screenshots: [
+      '/yomudoom/search-consolidated.png',
+      '/yomudoom/library-pt.png',
+      '/yomudoom/recommendations-pt.png',
+      '/yomudoom/similar-pt.png'
+    ],
+    technologies: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Room Database', 'Material 3', 'Android SDK'],
+    features: {
+      pt: [
+        'Busca consolidada ordenando fontes pela quantidade real de capítulos disponíveis',
+        'Recomendações locais inteligentes baseadas no que você já lê e acompanha',
+        'Descoberta de obras semelhantes diretamente na página de detalhes',
+        'Autoscroll ajustável para rolagem suave no leitor Webtoon',
+        'Retomada contextual do último capítulo sem alterar sua ordenação preferida',
+        'Privacidade absoluta: sem anúncios, sem telemetria e sem contas obrigatórias'
+      ],
+      en: [
+        'Consolidated search ranking sources by real available chapter count',
+        'Smart local recommendations based on your library and reading habits',
+        'Discovery of similar titles directly on each work details page',
+        'Adjustable auto-scroll for smooth continuous reading in Webtoon mode',
+        'Contextual last-chapter resumption without altering library sorting',
+        'Absolute privacy: no ads, no telemetry, and no mandatory accounts'
+      ]
+    },
+    highlights: {
+      pt: [
+        {
+          title: 'Busca Consolidada',
+          desc: 'Veja na hora qual fonte possui mais capítulos e a versão mais atualizada, evitando testes manuais.'
+        },
+        {
+          title: 'Leitura Aperfeiçoada',
+          desc: 'Autoscroll no modo Webtoon e retomada precisa do ponto exato onde você pausou.'
+        },
+        {
+          title: 'Software Livre & Ético',
+          desc: 'Preservação de licença Apache 2.0, atribuição rigorosa ao Mihon e transparência em todas as mudanças.'
+        }
+      ],
+      en: [
+        {
+          title: 'Consolidated Search',
+          desc: 'Instantly view which source has the most chapters and freshest releases without manual trial and error.'
+        },
+        {
+          title: 'Enhanced Reading',
+          desc: 'Adjustable auto-scroll in Webtoon mode and accurate resumption right where you left off.'
+        },
+        {
+          title: 'Open Source & Ethical',
+          desc: 'Preserves the Apache 2.0 license, full attribution to Mihon, and complete change transparency.'
+        }
+      ]
+    },
+    links: {
+      internalRoute: '/yomudoom',
+      website: 'https://yomudoom.github.io/YomuDoom/',
+      github: 'https://github.com/YomuDoom/YomuDoom',
+      releases: 'https://github.com/YomuDoom/YomuDoom/releases/latest'
+    }
+  },
+  {
+    id: 'universal-remote',
+    name: 'Controle Fire TV (Universal Remote)',
+    tagline: {
+      pt: 'Controle Fire TV pelo Wi-Fi local sem ADB e com pareamento seguro por PIN.',
+      en: 'Fire TV remote over local Wi-Fi without ADB and secure PIN pairing.'
+    },
+    description: {
+      pt: 'Aplicativo Android em Kotlin e Jetpack Compose para descobrir aparelhos Fire TV na rede local via SSDP/DIAL e parear diretamente por PIN via HTTPS (porta 8080), dispensando depuração ADB, contas na nuvem ou apps extras na TV.',
+      en: 'Android app in Kotlin and Jetpack Compose to discover Fire TV devices over local Wi-Fi via SSDP/DIAL and pair directly with a PIN via local HTTPS (port 8080), with no ADB debugging, cloud accounts, or extra TV apps needed.'
+    },
+    category: 'android',
+    status: 'experimental',
+    version: 'v0.1.0-poc',
+    platform: 'Android 8.0+ (Target 36)',
+    license: 'Open Source / Pessoal',
+    openSource: true,
+    isFeatured: true,
+    icon: '/universalremote/icon.svg',
+    technologies: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'SSDP / DIAL', 'HTTPS Local (TLS)', 'Android Keystore (AES-GCM)'],
+    features: {
+      pt: [
+        'Descoberta automática de aparelhos Fire TV na rede local via SSDP e DIAL IPv4',
+        'Pareamento interativo por código PIN de 4 dígitos exibido diretamente na TV',
+        'Transporte HTTPS local na porta 8080 para envio de comandos de navegação e OK',
+        'Sem necessidade de modo desenvolvedor nem depuração ADB ativada no Fire TV',
+        'Armazenamento seguro de token e certificado com criptografia AES-GCM no Keystore do celular',
+        'Verificação estrita de rede: descritores buscados apenas no IPv4 de origem sem redirecionamento'
+      ],
+      en: [
+        'Automatic Fire TV device discovery on local Wi-Fi via SSDP and DIAL IPv4',
+        'Interactive 4-digit PIN pairing displayed directly on the TV screen',
+        'Local HTTPS transport on port 8080 for navigation arrows and OK commands',
+        'No developer options or ADB debugging needed on the Fire TV device',
+        'Secure token and certificate storage encrypted with AES-GCM via Android Keystore',
+        'Strict network security: descriptors fetched exclusively from responding private IPv4 without redirects'
+      ]
+    },
+    highlights: {
+      pt: [
+        {
+          title: 'Sem ADB ou Hack',
+          desc: 'Utiliza os serviços nativos de comunicação local do próprio Fire TV sem precisar liberar portas de depuração.'
+        },
+        {
+          title: 'Criptografia em Hardware',
+          desc: 'Tokens e hashes de certificados são cifrados com chaves do Android Keystore vinculadas ao ID do dispositivo.'
+        },
+        {
+          title: '100% Local e Privado',
+          desc: 'Zero envio de dados para servidores externos, sem telemetria, sem anúncios e com funcionamento offline.'
+        }
+      ],
+      en: [
+        {
+          title: 'No ADB Required',
+          desc: 'Leverages Fire TV native local communication services without requiring exposed debug ports.'
+        },
+        {
+          title: 'Hardware Cryptography',
+          desc: 'Tokens and certificate hashes encrypted with Android Keystore keys bound to the device identifier.'
+        },
+        {
+          title: '100% Local & Private',
+          desc: 'Zero data sent to remote servers, no telemetry, no ads, and fully functional on private local network.'
+        }
+      ]
+    },
+    links: {
+      internalRoute: '/projects/universal-remote'
+    }
+  }
+];
+
+export const categories = [
+  { id: 'all', label: { pt: 'Todos os Apps', en: 'All Apps' } },
+  { id: 'android', label: { pt: 'Android', en: 'Android' } },
+  { id: 'web', label: { pt: 'Web', en: 'Web' } },
+  { id: 'tool', label: { pt: 'Ferramentas', en: 'Tools' } }
+] as const;
