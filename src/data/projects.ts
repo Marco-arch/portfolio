@@ -1,5 +1,7 @@
 import { Project } from '../types/project';
 
+const base = import.meta.env.BASE_URL;
+
 export const projects: Project[] = [
   {
     id: 'yomudoom',
@@ -19,13 +21,13 @@ export const projects: Project[] = [
     license: 'Apache 2.0',
     openSource: true,
     isFeatured: true,
-    icon: '/yomudoom/icon.png',
-    banner: '/yomudoom/search-consolidated.png',
+    icon: `${base}yomudoom/icon.png`,
+    banner: `${base}yomudoom/search-consolidated.png`,
     screenshots: [
-      '/yomudoom/search-consolidated.png',
-      '/yomudoom/library-pt.png',
-      '/yomudoom/recommendations-pt.png',
-      '/yomudoom/similar-pt.png'
+      `${base}yomudoom/search-consolidated.png`,
+      `${base}yomudoom/library-pt.png`,
+      `${base}yomudoom/recommendations-pt.png`,
+      `${base}yomudoom/similar-pt.png`
     ],
     technologies: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Room Database', 'Material 3', 'Android SDK'],
     features: {
@@ -101,7 +103,7 @@ export const projects: Project[] = [
     license: 'Open Source / Pessoal',
     openSource: true,
     isFeatured: true,
-    icon: '/universalremote/icon.svg',
+    icon: `${base}universalremote/icon.svg`,
     technologies: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'SSDP / DIAL', 'HTTPS Local (TLS)', 'Android Keystore (AES-GCM)'],
     features: {
       pt: [
@@ -174,7 +176,7 @@ export const projects: Project[] = [
     license: 'Open Source',
     openSource: true,
     isFeatured: true,
-    icon: '/mtgatutor/icon.svg',
+    icon: `${base}mtgatutor/icon.png`,
     technologies: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind CSS 4', 'Capacitor 8', 'Scryfall / Moxfield / EDHREC'],
     features: {
       pt: [
@@ -234,7 +236,7 @@ export const projects: Project[] = [
     license: 'Open Source',
     openSource: true,
     isFeatured: false,
-    icon: '/wheresmymoney/icon.svg',
+    icon: `${base}wheresmymoney/icon.svg`,
     technologies: ['Kotlin', 'Jetpack Compose', 'Material 3', 'Room Database', 'WorkManager', 'Open Finance (Pluggy)'],
     features: {
       pt: [

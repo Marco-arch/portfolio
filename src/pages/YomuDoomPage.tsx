@@ -166,7 +166,7 @@ export const YomuDoomPage: React.FC = () => {
 
           <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 sm:p-6 overflow-hidden flex justify-center">
             <img
-              src="/yomudoom/search-consolidated.png"
+              src={`${import.meta.env.BASE_URL}yomudoom/search-consolidated.png`}
               alt="Busca consolidada do YomuDoom"
               className="rounded-xl max-h-[500px] object-contain shadow-2xl border border-slate-800"
             />
@@ -190,7 +190,7 @@ export const YomuDoomPage: React.FC = () => {
               </p>
             </div>
             <img
-              src={isPt ? '/yomudoom/recommendations-pt.png' : '/yomudoom/recommendations-en.png'}
+              src={`${import.meta.env.BASE_URL}yomudoom/${isPt ? 'recommendations-pt.png' : 'recommendations-en.png'}`}
               alt="Recomendações"
               className="rounded-lg border border-slate-800/80 max-h-48 object-cover w-full"
             />
@@ -211,7 +211,7 @@ export const YomuDoomPage: React.FC = () => {
               </p>
             </div>
             <img
-              src={isPt ? '/yomudoom/similar-pt.png' : '/yomudoom/similar-en.png'}
+              src={`${import.meta.env.BASE_URL}yomudoom/${isPt ? 'similar-pt.png' : 'similar-en.png'}`}
               alt="Obras parecidas"
               className="rounded-lg border border-slate-800/80 max-h-48 object-cover w-full"
             />
@@ -232,7 +232,7 @@ export const YomuDoomPage: React.FC = () => {
               </p>
             </div>
             <img
-              src={isPt ? '/yomudoom/resume-pt.png' : '/yomudoom/resume-en.png'}
+              src={`${import.meta.env.BASE_URL}yomudoom/${isPt ? 'resume-pt.png' : 'resume-en.png'}`}
               alt="Retomada"
               className="rounded-lg border border-slate-800/80 max-h-48 object-cover w-full"
             />

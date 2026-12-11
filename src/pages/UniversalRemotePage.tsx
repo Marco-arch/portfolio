@@ -40,7 +40,7 @@ export const UniversalRemotePage: React.FC = () => {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <div className="w-20 h-20 rounded-3xl bg-slate-900 border border-slate-800 p-3 mx-auto mb-6 shadow-xl shadow-teal-500/10 flex items-center justify-center">
             <img
-              src="/universalremote/icon.svg"
+              src={`${import.meta.env.BASE_URL}universalremote/icon.svg`}
               alt="Universal Remote icon"
               className="w-full h-full object-contain"
             />
