@@ -279,8 +279,7 @@ export const projects: Project[] = [
 ];
 
 export const categories = [
-  { id: 'all', label: { pt: 'Todos os Apps', en: 'All Apps' } },
+  { id: 'all', label: { pt: 'Todos', en: 'All' } },
   { id: 'android', label: { pt: 'Android', en: 'Android' } },
-  { id: 'web', label: { pt: 'Web', en: 'Web' } },
-  { id: 'tool', label: { pt: 'Ferramentas', en: 'Tools' } }
+  { id: 'web', label: { pt: 'Web', en: 'Web' } }
 ] as const;

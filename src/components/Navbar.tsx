@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 import { translations } from '../i18n/translations';
-import { Menu, X, Globe, Github, Terminal } from 'lucide-react';
+import { Menu, X, Globe, Github } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const { language, setLanguage } = useLanguage();
@@ -18,141 +18,109 @@ export const Navbar: React.FC = () => {
   const navLinks = [
     { label: t.home, to: '/#home', isInternalAnchor: true },
     { label: t.apps, to: '/#apps', isInternalAnchor: true },
-    { label: t.yomudoom, to: '/yomudoom', isInternalAnchor: false, badge: 'Popular' },
     { label: t.about, to: '/#about', isInternalAnchor: true },
     { label: t.contact, to: '/#contact', isInternalAnchor: true },
   ];
 
   return (
-    <header className="sticky top-0 z-50 glass-panel border-b border-slate-800/80 transition-all">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 bg-zinc-950/85 backdrop-blur-md border-b border-zinc-800/80">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform">
-              <Terminal className="w-5 h-5 text-white" />
-            </div>
-            <div>
-              <span className="font-bold text-lg text-slate-100 group-hover:text-sky-400 transition-colors flex items-center gap-1.5">
-                Marco
-                <span className="text-xs px-1.5 py-0.5 rounded bg-sky-500/10 text-sky-400 font-mono font-normal border border-sky-500/20">
-                  apps
-                </span>
-              </span>
-            </div>
+          <Link to="/" className="flex items-center gap-2.5 group">
+            <span className="w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true" />
+            <span className="font-semibold text-base tracking-tight text-zinc-100 group-hover:text-white transition-colors">
+              Marco Almeida
+            </span>
+            <span className="hidden sm:inline text-xs font-mono text-zinc-500">
+              / dev
+            </span>
           </Link>
 
-          {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1 text-sm font-medium">
-            {navLinks.map((link) => (
+          <nav className="hidden md:flex items-center gap-1 text-sm font-medium" aria-label="Primary">
+            {navLinks.map((link) =>
               link.isInternalAnchor && isHomePage ? (
                 <a
                   key={link.to}
                   href={link.to.replace('/', '')}
-                  className="px-3.5 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5"
+                  className="px-3 py-1.5 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900 transition-colors"
                 >
                   {link.label}
-                  {link.badge && (
-                    <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30">
-                      {link.badge}
-                    </span>
-                  )}
                 </a>
               ) : (
                 <Link
                   key={link.to}
                   to={link.to}
-                  className="px-3.5 py-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5"
+                  className="px-3 py-1.5 rounded-lg text-zinc-400 hover:text-zinc-100 hover:bg-zinc-900 transition-colors"
                 >
                   {link.label}
-                  {link.badge && (
-                    <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30">
-                      {link.badge}
-                    </span>
-                  )}
                 </Link>
               )
-            ))}
+            )}
           </nav>
 
-          {/* Right Actions */}
-          <div className="hidden md:flex items-center gap-3">
-            {/* Language Switcher */}
+          <div className="hidden md:flex items-center gap-2">
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700 transition-all cursor-pointer"
+              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-mono font-medium bg-zinc-900 border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-700 transition-colors cursor-pointer"
               title="Mudar idioma / Switch language"
             >
-              <Globe className="w-3.5 h-3.5 text-sky-400" />
-              <span>{language === 'pt' ? 'Português' : 'English'}</span>
-              <span className="text-[10px] uppercase font-mono text-slate-500 ml-0.5">
-                {language === 'pt' ? 'PT' : 'EN'}
-              </span>
+              <Globe className="w-3.5 h-3.5 text-zinc-400" />
+              <span>{language.toUpperCase()}</span>
             </button>
 
-            {/* GitHub Profile */}
             <a
-              href="https://github.com/YomuDoom"
+              href="https://github.com/Marco-arch"
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 transition-colors"
-              title="GitHub"
+              className="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-900 transition-colors"
+              title="GitHub @Marco-arch"
+              aria-label="GitHub @Marco-arch"
             >
-              <Github className="w-5 h-5" />
+              <Github className="w-4 h-4" />
             </a>
           </div>
 
-          {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center gap-2">
             <button
               onClick={toggleLanguage}
-              className="p-2 rounded-lg text-xs font-mono font-bold bg-slate-900 border border-slate-800 text-sky-400"
+              className="px-2.5 py-1.5 rounded-lg text-xs font-mono font-semibold bg-zinc-900 border border-zinc-800 text-zinc-200"
             >
               {language.toUpperCase()}
             </button>
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+              className="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-900 transition-colors"
+              aria-label="Toggle menu"
             >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
-      </div>
 
-      {/* Mobile Menu Dropdown */}
-      {isOpen && (
-        <div className="md:hidden glass-panel border-b border-slate-800 px-4 pt-2 pb-6 space-y-2 animate-in slide-in-from-top-2 duration-200">
-          {navLinks.map((link) => (
-            <Link
-              key={link.to}
-              to={link.to}
-              onClick={() => setIsOpen(false)}
-              className="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-white"
-            >
-              <div className="flex items-center justify-between">
-                <span>{link.label}</span>
-                {link.badge && (
-                  <span className="text-xs px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300">
-                    {link.badge}
-                  </span>
-                )}
-              </div>
-            </Link>
-          ))}
-          <div className="pt-4 border-t border-slate-800 flex items-center justify-between">
-            <span className="text-xs text-slate-400">GitHub</span>
+        {isOpen && (
+          <div className="md:hidden py-3 border-t border-zinc-800/80 space-y-1">
+            {navLinks.map((link) => (
+              <a
+                key={link.to}
+                href={link.to.replace('/', '')}
+                onClick={() => setIsOpen(false)}
+                className="block px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white hover:bg-zinc-900"
+              >
+                {link.label}
+              </a>
+            ))}
             <a
-              href="https://github.com/YomuDoom"
+              href="https://github.com/Marco-arch"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs text-sky-400 flex items-center gap-1"
+              className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-zinc-300 hover:text-white hover:bg-zinc-900"
             >
-              github.com/YomuDoom
+              <Github className="w-4 h-4" />
+              <span>GitHub @Marco-arch</span>
             </a>
           </div>
-        </div>
-      )}
+        )}
+      </div>
     </header>
   );
 };
