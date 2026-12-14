@@ -162,59 +162,59 @@ export const projects: Project[] = [
     id: 'mtga-tutor',
     name: 'MtgaTutor',
     tagline: {
-      pt: 'Hub de decks, coleção e craftabilidade para Magic: The Gathering Arena.',
-      en: 'Deck hub, collection tracker, and craftability companion for MTG Arena.'
+      pt: 'Companheiro de coleção, Deck Forge, corte com EDHREC e planejador de curingas para MTG Arena.',
+      en: 'Collection companion, Deck Forge, EDHREC deck trimmer, and wildcard planner for MTG Arena.'
     },
     description: {
-      pt: 'Aplicativo Web e Android (Capacitor) que sincroniza sua coleção real a partir do Player.log do MTGA, calcula craftabilidade em decks do Moxfield e EDHREC, oferece construtor e playtest de decks e inclui enciclopédia interativa da Lore.',
-      en: 'Web and Android (Capacitor) app that syncs your real collection from MTGA Player.log, checks craftability against Moxfield and EDHREC decks, provides deck building and playtesting, and includes an interactive Lore encyclopedia.'
+      pt: 'Aplicação Web e Android (Capacitor) em constante evolução para montar decks de Brawl com a sua própria coleção longe do PC (Deck Forge), cortar listas comparando com a média do comandante no EDHREC, planejar curingas por retorno e explorar decks do Moxfield com cálculo real de cartas faltantes.',
+      en: 'Actively evolving Web and Android (Capacitor) companion to brew Brawl decks from your own collection away from your PC (Deck Forge), trim lists against each commander’s EDHREC average, prioritize wildcard crafts by return, and browse Moxfield decks with exact missing-card counts.'
     },
     category: 'web',
     status: 'stable',
-    version: 'v9.21',
+    version: 'v9.44',
     platform: 'Web & Android (Capacitor 8)',
-    license: 'Open Source',
+    license: 'MIT',
     openSource: true,
     isFeatured: true,
     icon: `${base}mtgatutor/icon.png`,
     technologies: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind CSS 4', 'Capacitor 8', 'Scryfall / Moxfield / EDHREC'],
     features: {
       pt: [
-        'Sincronização da coleção, Wildcards, Ouro, Gemas e histórico via Player.log do MTGA',
-        'Busca de decks no Moxfield e comandantes no EDHREC com cálculo de craftabilidade',
-        'Análise de curva de mana, base de terras, combos (Commander Spellbook) e playtest',
-        'Enciclopédia narrativa de Magic (Lore) com linha do tempo, personagens e atlas de planos'
+        'Deck Forge com filtros por tags de mecânica do Scryfall, metas competitivas e sugestões da sua coleção',
+        'Análise e Corte de Deck (Deck Trim) comparando sua lista com a média do comandante no EDHREC',
+        'Planejador de Curingas (ROI), Explorar Moxfield com faltantes, Fichário, Painel da Conta, Guias e Lore'
       ],
       en: [
-        'Collection, Wildcards, Gold, Gems, and match history sync from MTGA Player.log',
-        'Moxfield deck search and EDHREC commander hub with live craftability calculation',
-        'Mana curve analysis, land base tuning, combos (Commander Spellbook), and playtesting',
-        'Interactive Magic Lore encyclopedia with timeline, character gallery, and planar atlas'
+        'Deck Forge with Scryfall mechanic tag filters, competitive role targets, and collection suggestions',
+        'Deck Analysis and Deck Trimmer comparing your list against the commander’s EDHREC average',
+        'Wildcard Planner (ROI), Moxfield Explorer with missing cards, Binder view, Account Dashboard, Guides, and Lore'
       ]
     },
     highlights: {
       pt: [
         {
-          title: 'Craftabilidade Real',
-          desc: 'Mostra exatamente quais cartas faltam e quantos coringas você precisa para montar qualquer deck.'
+          title: 'Deckbuilding com a Sua Coleção',
+          desc: 'Filtre por mecânica e monte listas de 100 cartas com o que você já possui, mesmo longe do PC.'
         },
         {
-          title: 'Web + Android Nativo',
-          desc: 'Mesma experiência fluida no navegador e empacotada em APK via Capacitor 8 com cache offline.'
+          title: 'Web + APK Android',
+          desc: 'Acesse direto no navegador via GitHub Pages ou instale o APK assinado empacotado com Capacitor 8.'
         }
       ],
       en: [
         {
-          title: 'Real Craftability',
-          desc: 'Shows exactly which cards are missing and how many wildcards you need for any deck.'
+          title: 'Collection-First Brewing',
+          desc: 'Filter by mechanic tags and brew 100-card lists from cards you already own, even away from your PC.'
         },
         {
-          title: 'Web + Native Android',
-          desc: 'Same smooth experience in the browser and packaged as an Android APK via Capacitor 8 with offline cache.'
+          title: 'Web + Android APK',
+          desc: 'Use it directly in the browser via GitHub Pages or install the signed Capacitor 8 Android APK.'
         }
       ]
     },
     links: {
+      website: 'https://marco-arch.github.io/MtgaTutor/',
+      releases: 'https://github.com/Marco-arch/MtgaTutor/releases/latest',
       github: 'https://github.com/Marco-arch/MtgaTutor'
     }
   },
