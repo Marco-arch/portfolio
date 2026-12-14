@@ -219,6 +219,66 @@ export const projects: Project[] = [
     }
   },
   {
+    id: 'repopulse',
+    name: 'RepoPulse',
+    tagline: {
+      pt: 'Painel Android para acompanhar downloads de releases, clones, visitas e estrelas no GitHub.',
+      en: 'Android dashboard to track GitHub release downloads, clones, page views, and stars.'
+    },
+    description: {
+      pt: 'Aplicativo Android em React 19, TypeScript e Capacitor 8 com gráficos SVG leves, temas escuro e claro, cache offline, deltas por período e armazenamento seguro de token no Android Keystore.',
+      en: 'Android app built with React 19, TypeScript, and Capacitor 8 featuring lightweight SVG charts, dark and light themes, offline caching, period deltas, and Android Keystore token storage.'
+    },
+    category: 'android',
+    status: 'stable',
+    version: 'v1.4.0',
+    platform: 'Android 7.0+ (Capacitor 8)',
+    license: 'Open Source',
+    openSource: true,
+    isFeatured: true,
+    icon: `${base}repopulse/icon.svg`,
+    technologies: ['React 19', 'TypeScript', 'Vite 8', 'Capacitor 8', 'SVG Charts', 'Android Keystore'],
+    features: {
+      pt: [
+        'KPIs por período (7d, 14d, 30d, 90d, Tudo) com variação percentual, diferença absoluta e sparklines',
+        'Gráfico combinado diário em SVG com tooltip ao toque para clones, visitas e downloads',
+        'Estrelas, forks, issues, última release e tabela de downloads por tag em cada repositório',
+        'Seleção automática dos repositórios via token do GitHub ou adição manual de owner/repo públicos'
+      ],
+      en: [
+        'Period KPIs (7d, 14d, 30d, 90d, All) with percentage change, absolute delta, and sparklines',
+        'Interactive combined daily SVG chart with touch tooltip for clones, page views, and downloads',
+        'Stars, forks, open issues, latest release, and per-tag download breakdown for each repository',
+        'Automatic repository picker via GitHub token or manual tracking of any public owner/repo'
+      ]
+    },
+    highlights: {
+      pt: [
+        {
+          title: 'Sem Servidor Obrigatório',
+          desc: 'Funciona direto contra a API do GitHub com histórico diário salvo localmente e cache offline.'
+        },
+        {
+          title: 'Credenciais no Keystore',
+          desc: 'Tokens armazenados com segurança no Android Keystore e interface bilíngue (PT-BR / EN).'
+        }
+      ],
+      en: [
+        {
+          title: 'No Backend Required',
+          desc: 'Runs directly against the GitHub API with locally persisted daily snapshots and offline cache.'
+        },
+        {
+          title: 'Keystore-Backed Security',
+          desc: 'Tokens stored in the Android Keystore with bilingual (PT-BR / EN) interface and dark-first design.'
+        }
+      ]
+    },
+    links: {
+      github: 'https://github.com/Marco-arch/RepoPulse'
+    }
+  },
+  {
     id: 'wheres-my-money',
     name: 'WheresMyMoney',
     tagline: {
